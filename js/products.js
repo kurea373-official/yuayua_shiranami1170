@@ -1,0 +1,17 @@
+window.YPC_PRODUCTS=[
+ {id:'D001',category:'DIGITAL',name:'YPC Digital Starter Pack',price:0,description:'YPCのデジタルコンテンツを楽しむためのサンプルパック。',format:'TXT / Sample',file:'starter'},
+ {id:'R001',category:'RAILWAY',name:'Railway Journey Notes',price:300,description:'鉄道旅の記録をまとめるためのデジタルノート・サンプル。',format:'TXT / Sample',file:'railway'},
+ {id:'I001',category:'IMAGE',name:'Ivory Desktop Wallpaper',price:200,description:'アイボリー＆シャンパンをテーマにした壁紙用テキスト情報サンプル。',format:'TXT / Sample',file:'wallpaper'},
+ {id:'O001',category:'OTHER',name:'Creator Notes',price:150,description:'制作メモ・アイデア整理用のデジタルテンプレートサンプル。',format:'TXT / Sample',file:'creator'},
+ {id:'G102',category:'GAME',name:"Blackjack Collection",price:400,description:"ディーラーとの駆け引きを楽しむブラックジャック。",format:'ZIP / Game Package',gameFile:'downloads/games/G102-blackjack.zip',gamePage:'games/blackjack.html'},
+ {id:'G103',category:'GAME',name:"Mine Sweeper",price:300,description:"地雷を避けながらマスを開く定番パズル。",format:'ZIP / Game Package',gameFile:'downloads/games/G103-minesweeper.zip',gamePage:'games/minesweeper.html'},
+ {id:'G104',category:'GAME',name:"Othello Collection",price:400,description:"CPU対戦と盤面分析を楽しめるオセロ。",format:'ZIP / Game Package',gameFile:'downloads/games/G104-othello.zip',gamePage:'games/othello.html'},
+ {id:'G105',category:'GAME',name:"Numerical Reasoning 100",price:200,description:"数字を推理して正解を目指すゲーム。",format:'ZIP / Game Package',gameFile:'downloads/games/G105-number-guess.zip',gamePage:'games/number-guess.html'},
+ {id:'G106',category:'GAME',name:"Numerical Reasoning 1,000",price:200,description:"1,000までの数字を推理するチャレンジ。",format:'ZIP / Game Package',gameFile:'downloads/games/G106-number-guess-1000.zip',gamePage:'games/number-guess-1000.html'},
+ {id:'G107',category:'GAME',name:"Numerical Reasoning 10,000",price:200,description:"10,000までの数字を推理する上級チャレンジ。",format:'ZIP / Game Package',gameFile:'downloads/games/G107-number-guess-10000.zip',gamePage:'games/number-guess-10000.html'},
+ {id:'G101',category:'GAME',name:'Sudoku',price:200,description:'数字を埋めて完成を目指すロジックパズル。',format:'Online',gamePage:'games/sudoku.html'},
+ {id:'G108',category:'GAME',name:'Idaline Travel Achievements',price:200,description:'飯田線の旅と訪問実績を記録するコンテンツ。',format:'Online',gamePage:'games/idaline-travel.html'},
+ {id:'G109',category:'GAME',name:'Sig Project 2026',price:200,description:'スコアを競うシューティングゲーム。',format:'Online',gamePage:'games/sig-project.html'},
+ {id:'G110',category:'GAME',name:'Digital Staff Simulation',price:200,description:'乗務員支援システム風の行路表シミュレーション。',format:'Online',gamePage:'games/digital-staff.html'},
+ {id:'G111',category:'GAME',name:'Train Simulator',price:200,description:'飯田線の運転シミュレーター。',format:'Online',gamePage:'games/train-simulator.html'},
+];

@@ -1,0 +1,558 @@
+<!doctype html><html lang="ja"><head><script src="../js/game-auth.js"></script><script>if(!window.YPC_GAME_AUTH.isAuthenticated('sudoku')){location.replace('../login-sudoku.html');}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YPC OFFICIAL | Sudoku</title>
+<link rel="stylesheet" href="../css/kr-legacy.css"><style>
+.kr-embed-sudoku{
+    --casino-gold:#283ba6;
+    --casino-gold-light:#283ba6;
+    --bg:#ffffff;
+    --card:#ffffff;
+    --card-hover:#eaecf7;
+    --text:#080d27;
+    --sub:rgba(8,13,39,.6);
+    --border:rgba(40,59,166,.25);
+}
+.kr-embed-sudoku{
+    margin:0;
+    min-height:auto;
+    display:flex;
+    flex-direction:column;
+    background:#ffffff;
+    color:var(--text);
+}
+.kr-embed-sudoku h1{
+    width:100%;
+    text-align:center;
+    margin:25px 0 35px;
+    color:var(--casino-gold);
+    font-size:42px;
+    font-weight:700;
+    letter-spacing:.08em;
+}
+.kr-embed-sudoku #sudoku{
+    display:grid;
+    grid-template-columns:repeat(9,42px);
+    gap:0;
+    margin:30px auto;
+    width:378px;
+    padding:0;
+    background:#ffffff;
+    border:3px solid var(--casino-gold);
+    box-shadow:0 10px 30px rgba(40,59,166,.15);
+}
+.kr-embed-sudoku .cell{
+    width:42px;
+    height:42px;
+    background:#ffffff;
+    border:1px solid rgba(40,59,166,.25);
+    font-size:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:var(--text);
+    box-sizing:border-box;
+}
+.kr-embed-sudoku #controls button{
+    min-width:0;
+}
+.kr-embed-sudoku .cell input{
+    width:100%;
+    height:100%;
+    border:none;
+    text-align:center;
+    font-size:20px;
+    background:transparent;
+    color:var(--casino-gold);
+}
+.kr-embed-sudoku .cell:nth-child(3n){
+    border-right:2px solid var(--casino-gold);
+}
+.kr-embed-sudoku .cell:nth-child(9n){
+    border-right:none;
+}
+.kr-embed-sudoku .cell input:focus{
+    outline:none;
+    background:rgba(40,59,166,.08);
+}
+.kr-embed-sudoku .fixed{
+    background:var(--card-hover);
+    color:var(--casino-gold);
+    font-weight:bold;
+    box-shadow:inset 0 0 8px rgba(40,59,166,.15);
+}
+.kr-embed-sudoku #controls{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:22px;
+    margin:35px 0;
+}
+.kr-embed-sudoku #controls .button-row{
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+.kr-embed-sudoku button{
+    margin:5px;
+    padding:8px 18px;
+    background:var(--casino-gold);
+    color:#ffffff;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.2s;
+}
+.kr-embed-sudoku button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(40,59,166,.35);
+}
+.kr-embed-sudoku #previousResultsTable{
+    margin-top:20px;
+    display:none;
+}
+.kr-embed-sudoku table{
+    width:50%;
+    margin:20px auto;
+    border-collapse:collapse;
+    color:var(--text);
+}
+.kr-embed-sudoku th,.kr-embed-sudoku td{
+    padding:10px;
+    border:1px solid rgba(40,59,166,.25);
+    text-align:center;
+}
+.kr-embed-sudoku th{
+    background:var(--bg2,#eaecf7);
+    color:var(--casino-gold);
+}
+.kr-embed-sudoku .mode-tabs{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+.kr-embed-sudoku .mode-tab{
+    padding:10px 22px;
+    border-radius:999px;
+    border:1px solid rgba(40,59,166,.35);
+    background:#ffffff;
+    color:var(--text);
+    font-weight:bold;
+    font-size:14px;
+    cursor:pointer;
+    transition:.2s;
+}
+.kr-embed-sudoku .mode-tab:hover{
+    border-color:var(--casino-gold);
+    color:var(--casino-gold);
+}
+.kr-embed-sudoku .mode-tab.active{
+    background:var(--casino-gold);
+    color:#ffffff;
+    border-color:var(--casino-gold);
+    box-shadow:0 4px 14px rgba(40,59,166,.35);
+}
+.kr-embed-sudoku::-webkit-scrollbar-thumb{
+    background:var(--casino-gold);
+    border-radius:20px;
+}
+.kr-embed-sudoku .sudoku-footer{
+    margin-top:auto;
+    width:100%;
+    background:#ffffff;
+    color:var(--text);
+    border-top:2px solid var(--casino-gold);
+    padding:35px 0;
+}
+.kr-embed-sudoku .sudoku-footer h2{
+    color:var(--casino-gold);
+}
+.kr-embed-sudoku .sudoku-footer .footer-title{
+    color:var(--casino-gold);
+}
+.kr-embed-sudoku .sudoku-footer .footer-message{
+    color:var(--text);
+}
+.kr-embed-sudoku .sudoku-footer small{
+    color:var(--sub);
+}
+.kr-embed-sudoku .sudoku-footer .footer-divider{
+    height:2px;
+    background:rgba(40,59,166,.25);
+}
+.kr-embed-sudoku .sudoku-footer a{
+    color:var(--casino-gold);
+    text-decoration:none;
+}
+.kr-embed-sudoku .sudoku-footer a:hover{
+    color:#1c2b7f;
+}
+</style><link rel="stylesheet" href="../css/game-theme.css"></head><body class="yg-light"><header class="yg-head"><a href="../index.html"><img src="../assets/logo-mark.png" alt="YPC OFFICIAL"></a><nav><a href="../index.html">ホーム</a><a href="../contents.html">商品購入</a><a href="../omikuji.html">おみくじ</a><a href="../downloads.html">ゲーム</a><a href="../access.html">実績</a><a href="../creator.html">オーナーについて</a><a href="../mypage.html">マイページ</a></nav></header><div class="app"><main class="main"><div class="game"><section class="game-shell"><div class="game-embed kr-embed-sudoku">
+    <h1>ナンプレ（数独）</h1>
+    <div id="sudoku"></div>
+
+    <div id="controls">
+        <div class="mode-tabs" id="modeTabs">
+            <button class="mode-tab active" data-mode="easy" onclick="setDifficulty('easy')">下級</button>
+            <button class="mode-tab" data-mode="medium" onclick="setDifficulty('medium')">中級</button>
+            <button class="mode-tab" data-mode="hard" onclick="setDifficulty('hard')">上級</button>
+        </div>
+        <div class="button-row">
+            <button onclick="resetGame()">リセット</button>
+            <button onclick="restartGame()">リスタート</button>
+            <button onclick="showHint()">ヒント</button>
+            <button onclick="showSolution()">模範解答表示</button>
+            <button onclick="saveProgress()">作業保存</button>
+            <button onclick="showPreviousResults()">過去の結果を表示</button>
+        </div>
+    </div>
+
+    <h2>過去のゲーム結果</h2>
+    <table id="previousResultsTable">
+        <thead>
+            <tr>
+                <th>ゲーム回数</th>
+                <th>状態</th>
+            </tr>
+        </thead>
+        <tbody id="previousResultBody">
+        </tbody>
+    </table>
+
+    
+  <footer class="site-footer sudoku-footer">
+    <div class="footer-inner">
+
+        <h2>♠ YPC OFFICIAL ♣</h2>
+        <p class="footer-title">Number-Challenge Game </p>
+
+        <div class="footer-divider"></div>
+
+        <p class="footer-message">
+           Deep of Thinking
+        </p>
+
+        <small>
+            © 2026 Yua_shirakumo_1170. ALL Rights Reserved. <br>
+            Designed & Developed by YPC サイトID YPC005-@Yua_shirakumo_1170
+        </small>
+
+    </div>
+</footer>
+</div></section></div></main></div><script src="../js/common.js"></script><script>
+        let sudokuBoard = [];
+        let initialBoard = [];
+        let solutionBoard = [];
+        let previousResults = JSON.parse(localStorage.getItem('sudokuResults')) || [];
+        let currentGameNumber = previousResults.length + 1;
+        let difficulty = localStorage.getItem('sudokuDifficulty') || 'easy'; // デフォルトの難易度
+
+        function createBoard() {
+            const sudokuDiv = document.getElementById('sudoku');
+            sudokuDiv.innerHTML = '';
+
+            for (let i = 0; i < 9; i++) {
+                sudokuBoard[i] = [];
+                initialBoard[i] = [];
+                solutionBoard[i] = [];
+                for (let j = 0; j < 9; j++) {
+                    const cell = document.createElement('div');
+                    cell.className = 'cell';
+
+                    const input = document.createElement('input');
+                    input.type = 'text';
+                    input.maxLength = 1;
+                    input.dataset.row = i;
+                    input.dataset.col = j;
+                    input.addEventListener('input', validateInput);
+
+                    cell.appendChild(input);
+                    sudokuDiv.appendChild(cell);
+
+                    sudokuBoard[i][j] = 0;
+                    initialBoard[i][j] = 0;
+                }
+            }
+
+            // 一部のセルに初期値を設定（固定セル）
+            setInitialValues();
+        }
+
+        // 難易度モードを切り替える
+        function setDifficulty(mode) {
+            if (mode === difficulty) return;
+            if (!confirm('難易度を変更しますか？進行中のゲームが失われます。')) return;
+
+            difficulty = mode;
+            localStorage.setItem('sudokuDifficulty', mode);
+            document.querySelectorAll('.mode-tab').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.mode === mode);
+            });
+            createBoard();
+        }
+
+        function generateSolvedBoard() {
+            const board = Array.from({ length: 9 }, () => Array(9).fill(0));
+            fillBoard(board);
+            return board;
+        }
+
+        function fillBoard(board) {
+            function isValid(board, row, col, num) {
+                for (let i = 0; i < 9; i++) {
+                    if (board[row][i] === num || board[i][col] === num) {
+                        return false;
+                    }
+                }
+                const startRow = Math.floor(row / 3) * 3;
+                const startCol = Math.floor(col / 3) * 3;
+                for (let i = startRow; i < startRow + 3; i++) {
+                    for (let j = startCol; j < startCol + 3; j++) {
+                        if (board[i][j] === num) {
+                            return false;
+                        }
+                    }
+                }
+                return true;
+            }
+
+            function solve(board) {
+                for (let row = 0; row < 9; row++) {
+                    for (let col = 0; col < 9; col++) {
+                        if (board[row][col] === 0) {
+                            for (let num = 1; num <= 9; num++) {
+                                if (isValid(board, row, col, num)) {
+                                    board[row][col] = num;
+                                    if (solve(board)) {
+                                        return true;
+                                    } else {
+                                        board[row][col] = 0; // バックトラック
+                                    }
+                                }
+                            }
+                            return false; // 解が見つからなかった場合
+                        }
+                    }
+                }
+                return true; // 全てのセルが埋まった場合
+            }
+
+            solve(board);
+        }
+
+        function generateRandomInitialValues() {
+            const solvedBoard = generateSolvedBoard();
+            const initialValues = Array.from({ length: 9 }, () => Array(9).fill(0));
+            let filledCells = 0;
+            let maxCells;
+
+            // 難易度に応じて初期値の数を設定
+            switch (difficulty) {
+                case 'easy':
+                    maxCells = 20;
+                    break;
+                case 'medium':
+                    maxCells = 15;
+                    break;
+                case 'hard':
+                    maxCells = 10;
+                    break;
+                default:
+                    maxCells = 20;
+            }
+
+            while (filledCells < maxCells) {
+                const row = Math.floor(Math.random() * 9);
+                const col = Math.floor(Math.random() * 9);
+                if (initialValues[row][col] === 0) {
+                    initialValues[row][col] = solvedBoard[row][col];
+                    filledCells++;
+                }
+            }
+
+            return initialValues;
+        }
+
+      function setInitialValues() {
+    const solvedBoard = generateSolvedBoard();
+    const initialValues = generateRandomInitialValues();
+    for (let i = 0; i < 9; i++) {
+        for (let j = 0; j < 9; j++) {
+            solutionBoard[i][j] = solvedBoard[i][j];
+            if (initialValues[i][j] !== 0) {
+                const cell = document.querySelector(`[data-row="${i}"][data-col="${j}"]`); // 修正箇所
+                cell.value = initialValues[i][j];
+                cell.disabled = true;
+                cell.parentElement.classList.add('fixed');
+                sudokuBoard[i][j] = initialValues[i][j];
+                initialBoard[i][j] = initialValues[i][j];
+            }
+        }
+    }
+}
+
+    function validateInput(e) {
+        const input = e.target;
+        const value = parseInt(input.value);
+        const row = parseInt(input.dataset.row);
+        const col = parseInt(input.dataset.col);
+
+        if (isNaN(value) || value < 1 || value > 9) {
+            input.value = '';
+            return;
+        }
+
+        // 同じ行、列、3x3ブロックに同じ数字がないか検証
+        if (!isValidMove(row, col, value)) {
+            input.value = '';
+            return;
+        }
+
+        sudokuBoard[row][col] = value;
+        checkGameCompletion(); // ゲーム完了判定
+    }
+
+    function isValidMove(row, col, num) {
+        // 同じ行に同じ数字がないかチェック
+        for (let i = 0; i < 9; i++) {
+            if (i !== col && sudokuBoard[row][i] === num) {
+                return false;
+            }
+        }
+
+        // 同じ列に同じ数字がないかチェック
+        for (let i = 0; i < 9; i++) {
+            if (i !== row && sudokuBoard[i][col] === num) {
+                return false;
+            }
+        }
+
+        // 同じ3x3ブロックに同じ数字がないかチェック
+        const startRow = Math.floor(row / 3) * 3;
+        const startCol = Math.floor(col / 3) * 3;
+        for (let i = startRow; i < startRow + 3; i++) {
+            for (let j = startCol; j < startCol + 3; j++) {
+                if (i !== row && j !== col && sudokuBoard[i][j] === num) {
+                    return false;
+                }
+            }
+        }
+
+        return true;
+    }
+
+    function checkGameCompletion() {
+        for (let i = 0; i < 9; i++) {
+            for (let j = 0; j < 9; j++) {
+                if (sudokuBoard[i][j] === 0) {
+                    return; // まだ未入力のセルがある場合は完了していない
+                }
+            }
+        }
+        alert('ゲーム完了！おめでとうございます！');
+    }
+
+    function resetGame() {
+        if (confirm('リセットしますか？進行中のゲームが失われます。')) {
+            createBoard();
+        }
+    }
+
+    function restartGame() {
+        if (confirm('リスタートしますか？進行中のゲームが失われます。')) {
+            sudokuBoard = initialBoard.map(arr => arr.slice());
+            updateBoard();
+        }
+    }
+
+    function updateBoard() {
+        for (let i = 0; i < 9; i++) {
+            for (let j = 0; j < 9; j++) {
+                const input = document.querySelector(`[data-row="${i}"][data-col="${j}"]`);
+                if (!input.disabled) {
+                    input.value = sudokuBoard[i][j] || '';
+                }
+            }
+        }
+    }
+
+    function showHint() {
+        let emptyCells = [];
+        for (let i = 0; i < 9; i++) {
+            for (let j = 0; j < 9; j++) {
+                if (sudokuBoard[i][j] === 0) {
+                    emptyCells.push({ row: i, col: j });
+                }
+            }
+        }
+
+        if (emptyCells.length > 0) {
+            const randomCell = emptyCells[Math.floor(Math.random() * emptyCells.length)];
+            const correctValue = solutionBoard[randomCell.row][randomCell.col];
+            const input = document.querySelector(`[data-row="${randomCell.row}"][data-col="${randomCell.col}"]`);
+            input.value = correctValue;
+            sudokuBoard[randomCell.row][randomCell.col] = correctValue;
+            checkGameCompletion(); // ゲーム完了判定
+        } else {
+            alert('ヒントが見つかりません。');
+        }
+    }
+
+    function showSolution() {
+        if (confirm('模範解答を表示しますか？現在の進行は失われます。')) {
+            sudokuBoard = solutionBoard.map(arr => arr.slice());
+            updateBoard();
+            checkGameCompletion(); // ゲーム完了判定
+        }
+    }
+
+    function saveProgress() {
+        localStorage.setItem('sudokuProgress', JSON.stringify(sudokuBoard));
+        saveResult('進行中');
+        alert('ゲームが保存されました。');
+    }
+
+    function saveResult(status) {
+        previousResults.push({
+            gameNumber: currentGameNumber,
+            status: status
+        });
+        localStorage.setItem('sudokuResults', JSON.stringify(previousResults));
+        currentGameNumber++;
+    }
+
+    function showPreviousResults() {
+        const tableBody = document.getElementById('previousResultBody');
+        tableBody.innerHTML = '';
+
+        previousResults.forEach(result => {
+            const row = document.createElement('tr');
+            row.innerHTML = `<td>${result.gameNumber}</td><td>${result.status}</td>`;
+            tableBody.appendChild(row);
+        });
+
+        document.getElementById('previousResultsTable').style.display = 'table';
+    }
+
+    window.onload = function() {
+        document.querySelectorAll('.mode-tab').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.mode === difficulty);
+        });
+
+        const savedProgress = localStorage.getItem('sudokuProgress');
+        if (savedProgress) {
+            sudokuBoard = JSON.parse(savedProgress);
+            initialBoard = sudokuBoard.map(arr => arr.slice());
+            updateBoard();
+            checkGameCompletion(); // ゲーム完了判定
+        } else {
+            createBoard();
+        }
+
+        showPreviousResults();
+    };
+
+try{krUnlock('KR001')}catch(e){}</script><footer class="yg-foot"><a href="../terms.html">利用規約</a><a href="../creator.html">オーナーについて</a><br>© 2026 YPC OFFICIAL｜サイトオーナー：Yua_shirakumo_1170<br>※表示している価格はシミュレーション用です。実際の料金は一切かからず、すべて無料です。</footer></body></html>

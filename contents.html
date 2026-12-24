@@ -1,0 +1,20 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2a3fb0"><title>商品購入 | YPC OFFICIAL</title><link rel="stylesheet" href="css/style.css"><link rel="icon" href="assets/logo-mark.png"></head><body><header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="YPC OFFICIAL"></a>
+<div class="header-actions"><a class="cart-link" href="cart.html" aria-label="カートを見る">CART <span class="cart-count" data-cart-count>0</span></a></div>
+</div><div class="menubar"><button class="menu-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('primaryNav').classList.toggle('open'))">☰ メニュー</button><nav class="menu" id="primaryNav" aria-label="メインメニュー"><a href="index.html"><b>ホーム</b><small>Home</small></a><a href="contents.html" class="active" aria-current="page"><b>商品購入</b><small>Shop</small></a><a href="omikuji.html"><b>おみくじ</b><small>Fortune</small></a><a href="downloads.html"><b>ゲーム</b><small>Games</small></a><a href="access.html"><b>実績</b><small>Records</small></a><a href="creator.html"><b>オーナーについて</b><small>Creator</small></a><a href="mypage.html"><b>マイページ</b><small>My Page</small></a></nav></div></header><main class="main"><div class="container page"><div class="notice"><strong>※表示している価格はシミュレーション用です。実際の料金は一切かからず、すべて無料です。</strong></div>
+<div class="eyebrow">SHOP</div><h1 class="page-title">商品購入</h1><p class="lead">YPC OFFICIALで公開するゲームの購入ページです。</p>
+<div class="toolbar"><input id="search" type="search" placeholder="ゲーム名を検索"><select id="sort"><option value="default">おすすめ順</option><option value="price">価格が安い順</option><option value="name">名前順</option></select></div>
+<div class="section-heading"><h2>ゲーム購入</h2></div><div class="grid" id="productGrid"></div>
+<div class="notice">購入すると、ゲームごとのIDとパスワードがマイページに表示されます。決済はシミュレーションで、実際の課金はありません。</div>
+</div></main><footer class="site-footer"><a class="footer-logo" href="index.html"><img src="assets/logo-white.png" alt="YPC OFFICIAL"></a><div class="footer-cols"><div><h2>ショップ</h2><a href="contents.html">商品一覧</a><a href="downloads.html">ゲーム</a><a href="omikuji.html">おみくじ</a></div><div><h2>ショッピング</h2><a href="cart.html">カート</a><a href="checkout.html">ご注文手続き</a></div><div><h2>プレイ記録</h2><a href="access.html">アクセス・実績</a></div><div><h2>YPC OFFICIAL</h2><a href="index.html">ホーム</a><a href="creator.html">オーナーについて</a><a href="terms.html">利用規約</a></div></div><div class="footer-base">※表示している価格はシミュレーション用です。実際の料金は一切かからず、すべて無料です。<br>© <span data-year>2026</span> YPC OFFICIAL　｜　サイトオーナー：Yua_shirakumo_1170</div></footer><script src="js/common.js"></script>
+<script src="js/products.js"></script><script>
+const grid=document.getElementById('productGrid');
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(),sort=document.getElementById('sort').value;
+ const items=YPC_PRODUCTS.filter(p=>p.category==='GAME'&&(p.name+p.description).toLowerCase().includes(q));
+ items.sort(sort==='price'?(a,b)=>a.price-b.price:sort==='name'?(a,b)=>a.name.localeCompare(b.name):(a,b)=>a.id.localeCompare(b.id));
+ grid.innerHTML=items.map(p=>`<article class="card product-card"><div class="product-art">GAME</div><div class="product-body"><div class="meta">${p.id}${p.preparing?' / 準備中':''}</div><h3>${p.name}</h3><p>${p.description}</p><div class="price">${YPC.money(p.price)}</div><div class="product-actions"><a class="btn small" href="product.html?id=${p.id}">詳細</a><button class="btn small secondary" onclick="addCart('${p.id}')">カートに入れる</button></div></div></article>`).join('')||'<div class="empty">該当するゲームがありません。</div>';
+}
+function addCart(id){const p=YPC_PRODUCTS.find(x=>x.id===id),c=YPC.cart(),i=c.find(x=>x.id===id);if(i)i.qty++;else c.push({id,qty:1});YPC.saveCart(c);alert(p.name+'をカートに追加しました。');}
+document.getElementById('search').oninput=render;document.getElementById('sort').onchange=render;render();
+</script></body></html>
