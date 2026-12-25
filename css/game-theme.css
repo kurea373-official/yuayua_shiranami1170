@@ -4,7 +4,7 @@
 .yg-foot{padding:16px;text-align:center;background:#082627;color:#fff;font:12px/1.8 "Noto Sans JP",sans-serif}.yg-foot a{color:#fff;margin:0 8px}
 body.yg-light{margin:0;display:block;background:#fff!important;color:#082627;font-family:"Noto Sans JP",sans-serif}
 .yg-light .main{margin:0 auto!important;padding:24px 16px!important;width:auto!important;max-width:1100px;min-height:70vh}
-.yg-light .game-shell{box-shadow:none;border:1px solid #d9e8e8;border-top:3px solid #28a6a5;border-radius:4px;background:#fff}
+.yg-light .game-shell{box-shadow:none;border:1px solid #c8e8e8;border-top:3px solid #28a6a5;border-radius:4px;background:#fff}
 .yg-light .game-embed,.yg-light .game-embed>div{background-image:none}
 body.yg-app .yg-head{padding:4px 14px;font-size:12px}body.yg-app .yg-head img{height:24px}
 /* 全画面型は操作部を隠さないよう、右下の小さなメニューにする */

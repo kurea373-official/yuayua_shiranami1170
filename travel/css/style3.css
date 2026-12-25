@@ -15,13 +15,13 @@
 :root{
 
     /* Sky */
-    --sky:#9cdada;
-    --sky-light:#e8f6f6;
+    --sky:#90d1d1;
+    --sky-light:#e5f4f4;
     --sky-dark:#28a6a5;
 
     /* River */
     --river:#28a6a5;
-    --river-light:#9fdada;
+    --river-light:#92d2d1;
 
     /* Forest */
     --forest:#28a6a5;
@@ -32,8 +32,8 @@
     --wood-dark:#082627;
 
     /* Rail */
-    --rail:#555;
-    --rail-light:#808080;
+    --rail:#082627;
+    --rail-light:#28a6a5;
 
     /* Base */
     --bg:#f9fcfd;
@@ -41,8 +41,8 @@
 
     --card:rgba(255,255,255,.82);
 
-    --text:#2f2f2f;
-    --text-light:#626262;
+    --text:#082627;
+    --text-light:#28a6a5;
 
     --border:rgba(40,166,165,.12);
 
@@ -81,7 +81,7 @@ background:
 
 linear-gradient(
 180deg,
-#e3f5f5 0%,
+#e0f2f2 0%,
 #f9fcfd 18%,
 #ffffff 42%,
 #f9fcfd 100%);
@@ -225,12 +225,12 @@ repeating-linear-gradient(
 
 90deg,
 
-#555 0 22px,
-#555 22px 26px,
+#082627 0 22px,
+#082627 22px 26px,
 
 #28a6a5 26px 42px,
 
-#555 42px 46px
+#082627 42px 46px
 
 );
 
@@ -282,7 +282,7 @@ font-size:13px;
 
 margin-top:6px;
 
-color:#e8f6f6;
+color:#e5f4f4;
 
 letter-spacing:.08em;
 
@@ -491,7 +491,7 @@ font-weight:700;
 
 margin-bottom:30px;
 
-color:#dce6e6;
+color:#c7e8e8;
 
 letter-spacing:.05em;
 
@@ -568,7 +568,7 @@ padding:18px 0;
 
 border-bottom:
 
-1px dashed rgba(100,100,100,.15);
+1px dashed rgba(40,166,165,.15);
 
 transition:.25s;
 
@@ -590,7 +590,7 @@ color:var(--forest);
 
 .profile-value{
 
-color:#555;
+color:#082627;
 
 text-align:right;
 
@@ -760,11 +760,11 @@ background:
 linear-gradient(
 135deg,
 #28a6a5,
-#ff5050);
+#28a6a5);
 
 box-shadow:
 
-0 6px 15px rgba(255,120,70,.35);
+0 6px 15px rgba(40,166,165,.35);
 
 }
 
@@ -1149,7 +1149,7 @@ width:10px;
 
 ::-webkit-scrollbar-track{
 
-background:#e8f6f6;
+background:#e5f4f4;
 
 }
 
@@ -1193,7 +1193,7 @@ var(--forest)
 
 ::selection{
 
-background:#9fdbdb;
+background:#93d2d2;
 
 color:#fff;
 
@@ -1250,13 +1250,13 @@ repeating-linear-gradient(
 
 90deg,
 
-#666 0 20px,
+#28a6a5 0 20px,
 
-#666 20px 24px,
+#28a6a5 20px 24px,
 
 #28a6a5 24px 42px,
 
-#666 42px 46px
+#28a6a5 42px 46px
 
 );
 
@@ -1360,7 +1360,7 @@ footer p:last-child{
 
 font-size:13px;
 
-color:#d7f0f0;
+color:#d2ecec;
 
 letter-spacing:.08em;
 
@@ -1861,9 +1861,9 @@ text-align:center;
 
     border:
 
-    8px solid #b9e5e5;
+    8px solid #b1dfde;
 
-    background:#dbf2f2;
+    background:#d7efee;
 
     padding:8px;
 
@@ -1969,7 +1969,7 @@ text-align:center;
 
     overflow:hidden;
 
-    background:#ddd;
+    background:#bbe3e3;
 
     margin:35px 0;
 

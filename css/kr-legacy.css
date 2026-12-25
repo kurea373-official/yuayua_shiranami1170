@@ -1,6 +1,6 @@
 :root{
   --bg:#f9fcfd;
-  --bg2:#eaf7f7;
+  --bg2:#e7f5f5;
   --panel:rgba(255,255,255,.78);
   --panel2:#ffffff;
   --line:rgba(40,166,165,.18);
@@ -10,7 +10,7 @@
   --text:#082627;
   --muted:rgba(8,38,39,.58);
   --success:#28a6a5;
-  --danger:#e8577a;
+  --danger:#28a6a5;
   --sidebar:248px;
 }
 *{box-sizing:border-box}
