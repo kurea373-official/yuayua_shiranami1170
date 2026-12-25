@@ -33,33 +33,30 @@ body>footer:not(.yg-foot){text-align:center;padding:12px}
 .board u{display:flex;justify-content:space-between;padding:0 10px;text-decoration:none;font-weight:700;font-size:13px}
 .board u span{display:block;font-size:13px;text-align:left}.board u span+span{text-align:right}.board small{display:block;font-weight:400;font-size:10px}
 @media(max-width:800px){.hero{padding-top:24px}.board{position:static;display:block;margin:0 auto 20px}}
+/*v2*/
+body{background:linear-gradient(#eef1fa,#fff 600px)!important}
+.hero{min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;padding:48px max(24px,calc(50% - 480px)) 40px;border-bottom:0;background:linear-gradient(100deg,rgba(13,22,66,.92),rgba(13,22,66,.55) 55%,rgba(13,22,66,.15)),url("../image/30.jpg") center/cover}
+.hero h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(26px,5vw,48px);line-height:1.45;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.hero nav a{background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.5);padding:8px 24px}.hero nav a:hover{background:#f07800}
+.board{right:max(20px,calc(50% - 480px))}
+main{max-width:1000px}main section{background:none;padding:24px 0;margin:8px 0}
+main h2{border:0;padding:0;font-size:24px;display:flex;align-items:center;gap:12px}main h2::after{content:"";flex:1;height:4px;border-radius:4px;background:linear-gradient(90deg,#f07800,transparent)}
+.news{border:0;border-radius:99px;background:#fff;box-shadow:0 8px 24px rgba(29,43,107,.12);padding:14px 26px;margin-top:-4px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.st{padding:0;border:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 6px 20px rgba(29,43,107,.14);transition:.25s}
+.st:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(29,43,107,.25);background:#fff;color:#1d2b6b}
+.st img,.st .noimg{display:flex;width:100%;height:140px;object-fit:cover;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#1d2b6b 0 14px,#24357f 14px 28px);color:#fff;font-size:11px;letter-spacing:.25em}
+.st b{display:block;padding:12px;border-top:5px solid #f07800;font-size:17px}
+dl,main section>p{background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 4px 16px rgba(29,43,107,.08)}
+@media(max-width:800px){.hero{min-height:0;padding:24px}.board{position:static}.grid{grid-template-columns:1fr 1fr;gap:10px}.st img,.st .noimg{height:100px}}
 </style></head>
 <body class="yg-light"><header class="yg-head"><a href="../index.html"><img src="../assets/logo-mark.png" alt="YPC OFFICIAL"></a><nav><a href="../index.html">ホーム</a><a href="../contents.html">商品購入</a><a href="../omikuji.html">おみくじ</a><a href="../downloads.html">ゲーム</a><a href="../access.html">実績</a><a href="../creator.html">オーナーについて</a><a href="../mypage.html">マイページ</a></nav></header>
 <div class="hero"><a class="board" href="#hikyo" aria-label="飯田線の駅一覧へ"><b>いいだせん</b><span>飯田線</span><i>Iida Line</i><em></em><u><span>◀ とよはし<small>Toyohashi</small></span><span>たつの ▶<small>Tatsuno</small></span></u></a>
 <p>IIDA LINE</p><h1>全国屈指のローカル線！！<br>飯田線の紹介ブログ</h1><nav><a href="#hikyo">秘境駅</a><a href="#osusume">おすすめ駅</a><a href="#kyusen">旧線</a></nav></div>
 <main><p class="news">【新着情報】 2025年8月12日サイトオープンしました！！</p>
-<section id="hikyo"><h2>秘境駅リスト<em>11駅</em></h2><div class="grid"><a class="st" href="tiyo.html">千代駅</a><a class="st" href="kinno.html">金野駅</a><a class="st" href="tamoto.html">田本駅</a><a class="st" href="shiteguri.html">為栗駅</a><a class="st" href="inakozawa.html">伊那小沢駅</a><a class="st" href="nakaisamurai.html">中井侍駅</a><a class="st" href="kowada.html">小和田駅</a><a class="st" href="ozore.html">大嵐駅</a><a class="st" href="aiduki.html">相月駅</a><a class="st" href="ikeba.html">池場駅</a><a class="st" href="kakidaira.html">柿平駅</a></div></section>
-<section id="osusume"><h2>秘境駅以外のおすすめ駅（近日公開予定）<em>14駅</em></h2><div class="grid"><a class="st" href="karakasa.html">唐笠駅<small>準備中</small></a><a class="st" href="kadoshima.html">門島駅<small>準備中</small></a><a class="st" href="nukuta.html">温田駅<small>準備中</small></a><a class="st" href="hiraoka.html">平岡駅<small>準備中</small></a><a class="st" href="ugusu.html">鶯巣駅<small>準備中</small></a><a class="st" href="misakubo.html">水窪駅<small>準備中</small></a><a class="st" href="mukaichiba.html">向市場駅<small>準備中</small></a><a class="st" href="sakuma.html">佐久間駅<small>準備中</small></a><a class="st" href="chubutenryu.html">中部天竜駅<small>準備中</small></a><a class="st" href="shimokawai.html">下川合駅<small>準備中</small></a><a class="st" href="hayase.html">早瀬駅<small>準備中</small></a><a class="st" href="urakawa.html">浦川駅<small>準備中</small></a><a class="st" href="kamiichiba.html">上市場駅<small>準備中</small></a><a class="st" href="izunma.html">出馬駅<small>準備中</small></a></div></section>
-<section id="kyusen"><h2>旧線リスト<em>3駅</em></h2><div class="grid"><a class="st" href="toyoneguchi.html">豊根口駅<small>準備中</small></a><a class="st" href="tenryu-yamamuro.html">天竜山室駅<small>準備中</small></a><a class="st" href="shirakami.html">白神駅<small>準備中</small></a></div></section>
+<section id="hikyo"><h2>秘境駅リスト<em>11駅</em></h2><div class="grid"><a class="st" href="tiyo.html"><img src="../image/1.jpg" alt="" loading="lazy"><b>千代駅</b></a><a class="st" href="kinno.html"><img src="../image/5.jpg" alt="" loading="lazy"><b>金野駅</b></a><a class="st" href="tamoto.html"><img src="../image/9.jpg" alt="" loading="lazy"><b>田本駅</b></a><a class="st" href="shiteguri.html"><img src="../image/16.jpg" alt="" loading="lazy"><b>為栗駅</b></a><a class="st" href="inakozawa.html"><img src="../image/21.jpg" alt="" loading="lazy"><b>伊那小沢駅</b></a><a class="st" href="nakaisamurai.html"><img src="../image/26.jpg" alt="" loading="lazy"><b>中井侍駅</b></a><a class="st" href="kowada.html"><img src="../image/31.jpg" alt="" loading="lazy"><b>小和田駅</b></a><a class="st" href="ozore.html"><img src="../image/45.jpg" alt="" loading="lazy"><b>大嵐駅</b></a><a class="st" href="aiduki.html"><img src="../image/50.jpg" alt="" loading="lazy"><b>相月駅</b></a><a class="st" href="ikeba.html"><img src="../image/75.jpg" alt="" loading="lazy"><b>池場駅</b></a><a class="st" href="kakidaira.html"><img src="../image/57.jpg" alt="" loading="lazy"><b>柿平駅</b></a></div></section>
+<section id="osusume"><h2>秘境駅以外のおすすめ駅（近日公開予定）<em>14駅</em></h2><div class="grid"><a class="st" href="karakasa.html"><span class="noimg">COMING SOON</span><b>唐笠駅</b></a><a class="st" href="kadoshima.html"><span class="noimg">COMING SOON</span><b>門島駅</b></a><a class="st" href="nukuta.html"><span class="noimg">COMING SOON</span><b>温田駅</b></a><a class="st" href="hiraoka.html"><span class="noimg">COMING SOON</span><b>平岡駅</b></a><a class="st" href="ugusu.html"><span class="noimg">COMING SOON</span><b>鶯巣駅</b></a><a class="st" href="misakubo.html"><span class="noimg">COMING SOON</span><b>水窪駅</b></a><a class="st" href="mukaichiba.html"><span class="noimg">COMING SOON</span><b>向市場駅</b></a><a class="st" href="sakuma.html"><span class="noimg">COMING SOON</span><b>佐久間駅</b></a><a class="st" href="chubutenryu.html"><span class="noimg">COMING SOON</span><b>中部天竜駅</b></a><a class="st" href="shimokawai.html"><span class="noimg">COMING SOON</span><b>下川合駅</b></a><a class="st" href="hayase.html"><span class="noimg">COMING SOON</span><b>早瀬駅</b></a><a class="st" href="urakawa.html"><span class="noimg">COMING SOON</span><b>浦川駅</b></a><a class="st" href="kamiichiba.html"><span class="noimg">COMING SOON</span><b>上市場駅</b></a><a class="st" href="izunma.html"><span class="noimg">COMING SOON</span><b>出馬駅</b></a></div></section>
+<section id="kyusen"><h2>旧線リスト<em>3駅</em></h2><div class="grid"><a class="st" href="toyoneguchi.html"><span class="noimg">COMING SOON</span><b>豊根口駅</b></a><a class="st" href="tenryu-yamamuro.html"><span class="noimg">COMING SOON</span><b>天竜山室駅</b></a><a class="st" href="shirakami.html"><span class="noimg">COMING SOON</span><b>白神駅</b></a></div></section>
 <section><h2>飯田線について</h2><dl><div><dt>路線名</dt><dd>飯田線（豊橋駅〜辰野駅）</dd></div><div><dt>総営業キロ</dt><dd>195.7km</dd></div><div><dt>駅数</dt><dd>94駅</dd></div><div><dt>使用車両</dt><dd>373系（静岡車両区所属F編成）/ 313系(大垣車両区所属R100 R200 J170 J173??) / 213系（大垣車両区所属） / 211系(N編成）</dd></div><div><dt>種別</dt><dd>普通 / 快速(一日上り一本のみ) / 臨時快速 / 特急（伊那路１～４号）</dd></div><div><dt>特徴</dt><dd>豊橋駅から辰野駅までを結ぶ超等距離鈍行！！天竜川に沿って蛇行を繰り返すその景色はまさに絶景！！</dd></div></dl></section>
 <section><h2>サイトをご覧いただくにあたって</h2><p>☆サイトをご覧いただきありがとうございます！！サイトをご覧いただくにあたり以下の内容を守っていただきたいと思います。</p><p>☆大嵐・相月・池場は秘境駅ではありませんが秘境駅と同等の価値があると感じているためここに掲載しています。</p><p>☆当サイトの写真またはプログラムコードは@Yua_shirakumo_1170に帰属するものです。写真を保存し友人などに共有することは行っていただいてもよろしいのですがサイトのプログラムコードを複製し自分のサイトであることを発言したり、このサイト内で扱われている写真などを自分のサイトのコンテンツとして無断転載する行為を禁じます。</p><p><a class="contact" href="https://forms.cloud.microsoft/r/Gx0xEAyAcE">お問い合わせフォームへ</a></p></section></main>
-<footer class="site-footer blackjack-footer">
-    <div class="footer-inner">
-
-        <h4>♠ YPC OFFICIAL ♣</h4>
-        <p class="footer-title">Ida line travel journey</p>
-
-        <div class="footer-divider"></div>
-
-        <p class="footer-message">
-            
-        </p>
-
-        <small>
-            © 2026 Yua_shirakumo_1170. ALL Rights Reserved. <br>
-            Designed & Developed by YPC サイトID YPC008-@Yua_shirakumo_1170
-        </small>
-
-    </div>
-</footer>
 <footer class="yg-foot"><a href="../terms.html">利用規約</a><a href="../creator.html">オーナーについて</a><br>© 2026 YPC OFFICIAL｜サイトオーナー：Yua_shirakumo_1170<br>※表示している価格はシミュレーション用です。実際の料金は一切かからず、すべて無料です。</footer></body></html>
