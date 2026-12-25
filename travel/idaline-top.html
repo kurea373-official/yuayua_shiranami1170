@@ -10,9 +10,32 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
    　
-<link rel="stylesheet" href="../css/game-theme.css"><link rel="stylesheet" href="css/top.css"></head>
+<link rel="stylesheet" href="../css/game-theme.css"><style>
+body{background:#f5f6fb!important}
+.hero{position:relative;padding:48px 24px 28px;background:#1d2b6b;color:#fff;border-bottom:8px solid #e8863a}
+.hero h1{margin:4px 0 20px;font-size:clamp(22px,4vw,38px);color:#fff}.hero p{margin:0;letter-spacing:.3em;font-size:12px}
+.hero nav{display:flex;gap:8px;flex-wrap:wrap}.hero nav a{color:#fff;border:1px solid #fff;border-radius:99px;padding:4px 18px;text-decoration:none}
+.board{position:absolute;top:20px;right:20px;background:#fff;color:#1d2b6b;border-radius:6px;padding:8px 22px;text-align:center;text-decoration:none;border-bottom:6px solid #e8863a}
+.board span,.board i{display:block;font:normal 11px sans-serif}.board b{font-size:22px}
+main{max-width:960px;margin:auto;padding:20px 16px}main section{background:#fff;border-radius:10px;padding:20px;margin:16px 0}
+main h2{margin:0 0 14px;font-size:20px;border-left:6px solid #2a3fb0;padding-left:10px}main h2 em{font:normal 12px sans-serif;margin-left:10px;color:#666}
+.news{background:#fff3e6;border-left:6px solid #e8863a;padding:12px 16px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.st{display:block;text-align:center;padding:14px 4px;border:2px solid #2a3fb0;border-radius:8px;color:#1d2b6b;font-weight:700;text-decoration:none}
+.st:hover{background:#2a3fb0;color:#fff}.st small{display:block;font-size:10px;font-weight:400;opacity:.7}
+dl div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #e3e5f0}dt{flex:0 0 7em;font-weight:700}dd{margin:0}
+.contact{display:inline-block;background:#2a3fb0;color:#fff;padding:10px 22px;border-radius:6px}
+body>footer:not(.yg-foot){text-align:center;padding:12px}
+@media(max-width:600px){.hero{padding-top:110px}}
+.board{width:270px;padding:10px 0 6px;border-radius:2px;border:1px solid #bbb;border-bottom:1px solid #bbb;color:#111;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.board b{display:block;font-size:30px;letter-spacing:.08em;line-height:1.3}.board>span{font-size:14px;font-weight:700}.board>i{font-style:normal;font-size:12px}
+.board em{display:block;height:8px;background:#f07800;margin:6px 0 4px}
+.board u{display:flex;justify-content:space-between;padding:0 10px;text-decoration:none;font-weight:700;font-size:13px}
+.board u span{display:block;font-size:13px;text-align:left}.board u span+span{text-align:right}.board small{display:block;font-weight:400;font-size:10px}
+@media(max-width:800px){.hero{padding-top:24px}.board{position:static;display:block;margin:0 auto 20px}}
+</style></head>
 <body class="yg-light"><header class="yg-head"><a href="../index.html"><img src="../assets/logo-mark.png" alt="YPC OFFICIAL"></a><nav><a href="../index.html">ホーム</a><a href="../contents.html">商品購入</a><a href="../omikuji.html">おみくじ</a><a href="../downloads.html">ゲーム</a><a href="../access.html">実績</a><a href="../creator.html">オーナーについて</a><a href="../mypage.html">マイページ</a></nav></header>
-<div class="hero"><a class="board" href="#hikyo"><span>駅一覧</span><b>飯田線</b><i>豊橋 ⇔ 辰野</i></a>
+<div class="hero"><a class="board" href="#hikyo" aria-label="飯田線の駅一覧へ"><b>いいだせん</b><span>飯田線</span><i>Iida Line</i><em></em><u><span>◀ とよはし<small>Toyohashi</small></span><span>たつの ▶<small>Tatsuno</small></span></u></a>
 <p>IIDA LINE</p><h1>全国屈指のローカル線！！<br>飯田線の紹介ブログ</h1><nav><a href="#hikyo">秘境駅</a><a href="#osusume">おすすめ駅</a><a href="#kyusen">旧線</a></nav></div>
 <main><p class="news">【新着情報】 2025年8月12日サイトオープンしました！！</p>
 <section id="hikyo"><h2>秘境駅リスト<em>11駅</em></h2><div class="grid"><a class="st" href="tiyo.html">千代駅</a><a class="st" href="kinno.html">金野駅</a><a class="st" href="tamoto.html">田本駅</a><a class="st" href="shiteguri.html">為栗駅</a><a class="st" href="inakozawa.html">伊那小沢駅</a><a class="st" href="nakaisamurai.html">中井侍駅</a><a class="st" href="kowada.html">小和田駅</a><a class="st" href="ozore.html">大嵐駅</a><a class="st" href="aiduki.html">相月駅</a><a class="st" href="ikeba.html">池場駅</a><a class="st" href="kakidaira.html">柿平駅</a></div></section>
