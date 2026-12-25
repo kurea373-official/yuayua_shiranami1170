@@ -14,17 +14,17 @@
     --border-flat: #2a2a2a;   
     
     --rail-white: #ffffff;
-    --rail-green: #00ff66;    
-    --rail-yellow: #ffcc00;   
-    --rail-red: #ff3333;      
+    --rail-green: #111111;    
+    --rail-yellow: #c4c4c4;   
+    --rail-red: #111111;      
     --text-muted: #555555;    
     
-    --color-special-rapid: #F08200;   
-    --color-rapid: #FFD700;           
-    --color-commuter-rapid: #9ACD32;  
-    --color-new-rapid: #191970;      
-    --color-local: #00A65A;           
-    --color-ltd-exp: #00B2E5;         
+    --color-special-rapid: #111111;   
+    --color-rapid: #cacaca;           
+    --color-commuter-rapid: #111111;  
+    --color-new-rapid: #050505;      
+    --color-local: #111111;           
+    --color-ltd-exp: #111111;         
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -59,7 +59,7 @@ html, body {
     border-radius: 2px;
 }
 .train-meta { display: flex; align-items: center; gap: 12px; }
-.status-badge { background: #0054a6; color: #fff; font-size: 11px; font-weight: 900; padding: 2px 6px; border-radius: 1px; }
+.status-badge { background: #0b0b0b; color: #fff; font-size: 11px; font-weight: 900; padding: 2px 6px; border-radius: 1px; }
 .train-id { font-family: 'Consolas', monospace; font-size: 22px; font-weight: 900; color: var(--rail-green); }
 .system-title { font-size: 12px; font-weight: 900; color: var(--text-muted); letter-spacing: 2px; }
 .live-clock { font-family: 'Consolas', monospace; font-size: 24px; font-weight: bold; color: var(--rail-white); }
@@ -118,18 +118,18 @@ html, body {
     line-height: 1;
 }
 .status-led-badge.stop {
-    background: rgba(0, 255, 102, 0.15);
+    background: rgba(17,17,17, 0.15);
     color: var(--rail-green);
-    border: 1px solid rgba(0, 255, 102, 0.4);
+    border: 1px solid rgba(17,17,17, 0.4);
 }
 .status-led-badge.pass {
-    background: rgba(241, 90, 36, 0.1);
-    color: #f15a24;
-    border: 1px solid rgba(241, 90, 36, 0.3);
+    background: rgba(17,17,17, 0.1);
+    color: #111111;
+    border: 1px solid rgba(17,17,17, 0.3);
 }
 
 .staf-row.active {
-    background: #061f0e !important;
+    background: #030303 !important;
     box-shadow: inset 4px 0 0 var(--rail-green);
     opacity: 1.0 !important;
 }
@@ -142,7 +142,7 @@ html, body {
 }
 .staf-row.is-pass-station .staf-station-name { color: #555555; font-weight: 700; }
 .staf-row.is-pass-station .staf-time-cell { 
-    color: #443c28; 
+    color: #090909; 
     font-size: 16px; 
     font-weight: 900;
 }
@@ -257,9 +257,9 @@ html, body {
 .bottom-actions { display: flex; flex-direction: column; gap: 4px; }
 .console-log { background: #050505; border: 1px solid var(--border-flat); padding: 6px 12px; font-family: monospace; font-size: 11px; color: #666; }
 .button-group { display: flex; gap: 6px; }
-.btn-core.arrival { flex: 2.5; height: 60px; font-size: 18px; background: #0054a6; border-bottom: 4px solid #003366; }
-.btn-core.arrival:active { background: #004488; transform: translateY(2px); border-bottom-width: 2px; }
-.btn-core.skip { flex: 1; height: 60px; background: #994500; }
+.btn-core.arrival { flex: 2.5; height: 60px; font-size: 18px; background: #0b0b0b; border-bottom: 4px solid #070707; }
+.btn-core.arrival:active { background: #090909; transform: translateY(2px); border-bottom-width: 2px; }
+.btn-core.skip { flex: 1; height: 60px; background: #0e0e0e; }
 .btn-core.repeat { flex: 1; height: 60px; background: #222222; border: 1px solid #333; }
 .btn-core {
     border: none; border-radius: 2px; font-size: 14px; font-weight: 900; cursor: pointer; color: #ffffff;
@@ -267,9 +267,9 @@ html, body {
 }
 
 .modal-overlay { position: fixed; inset: 0; background: #000000; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; }
-.modal-window { width: 100%; max-width: 460px; background: var(--bg-card); border: 1px solid var(--border-flat); padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 0 20px rgba(0,84,166,0.2); }
+.modal-window { width: 100%; max-width: 460px; background: var(--bg-card); border: 1px solid var(--border-flat); padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 0 20px rgba(11,11,11,0.2); }
 .modal-title { font-size: 18px; font-weight: 900; text-align: center; letter-spacing: 1px; color: #fff; border-bottom: 1px solid var(--border-flat); padding-bottom: 10px; }
-.group-title { font-size: 11px; color: #00a0e9; font-weight: 900; letter-spacing: 1px; margin-bottom: -6px; }
+.group-title { font-size: 11px; color: #111111; font-weight: 900; letter-spacing: 1px; margin-bottom: -6px; }
 
 .selector-row { display: flex; flex-wrap: wrap; justify-content: space-around; background: #050505; padding: 6px; border: 1px solid var(--border-flat); font-size: 13px; font-weight: 700; gap: 4px; }
 .selector-row label { flex: 1; text-align: center; padding: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; background: #111; border: 1px solid #222; }
@@ -398,7 +398,7 @@ input[value="特別快速"]:checked + .type-tile{background: var(--color-special
 }
 
 </style>
-<link rel="stylesheet" href="../css/game-theme.css"></head>
+<link rel="stylesheet" href="../css/game-theme.css"><link rel="stylesheet" href="../css/mono.css"></head>
 <body class="yg-app yg-float"><header class="yg-head"><a href="../index.html"><img src="../assets/logo-mark.png" alt="YPC OFFICIAL"></a><nav><a href="../index.html">ホーム</a><a href="../contents.html">商品購入</a><a href="../omikuji.html">おみくじ</a><a href="../downloads.html">ゲーム</a><a href="../access.html">実績</a><a href="../creator.html">オーナーについて</a><a href="../mypage.html">マイページ</a></nav></header>
 
 <div class="app-wrapper">
@@ -444,7 +444,7 @@ input[value="特別快速"]:checked + .type-tile{background: var(--color-special
             </div>
 
             <div class="broadcast-card">
-                <span class="card-label" style="color: #0054a6">▼ INFORMATION</span>
+                <span class="card-label" style="color: #0b0b0b">▼ INFORMATION</span>
                 <div class="broadcast-text" id="uiBroadcastText">CSVデータを読み込むと、ここに案内テキストが展開されます。</div>
             </div>
 
@@ -933,5 +933,5 @@ function getDistance(lat1, lon1, lat2, lon2) {
 }
     
 </script>
-<style>.ypc-pill{position:fixed;left:6px;bottom:6px;z-index:60;max-width:55vw;margin:0;padding:3px 8px;background:#fff3e6;color:#3a2500;border:1px solid #f07800;border-radius:6px;font:700 10px/1.5 sans-serif;pointer-events:none}</style><p class="ypc-pill">非公式サイトです。鉄道会社とは関係ありません。</p></body>
+<style>.ypc-pill{position:fixed;left:6px;bottom:6px;z-index:60;max-width:55vw;margin:0;padding:3px 8px;background:#fafafa;color:#060606;border:1px solid #111111;border-radius:6px;font:700 10px/1.5 sans-serif;pointer-events:none}</style><p class="ypc-pill">非公式サイトです。鉄道会社とは関係ありません。</p></body>
 </html>

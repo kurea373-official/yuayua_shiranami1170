@@ -1,12 +1,12 @@
 /* ゲーム画面を現在のYPC OFFICIALの見た目にそろえる */
-.yg-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:8px 20px;background:#fff;border-bottom:3px solid #28a6a5;font:700 14px/1.6 "Noto Sans JP",sans-serif;position:relative;z-index:50}
-.yg-head img{height:34px;display:block}.yg-head nav{display:flex;flex-wrap:wrap;gap:4px 18px}.yg-head a{color:#082627;text-decoration:none}.yg-head a:hover{color:#28a6a5;text-decoration:underline}
-.yg-foot{padding:16px;text-align:center;background:#082627;color:#fff;font:12px/1.8 "Noto Sans JP",sans-serif}.yg-foot a{color:#fff;margin:0 8px}
-body.yg-light{margin:0;display:block;background:#fff!important;color:#082627;font-family:"Noto Sans JP",sans-serif}
+.yg-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:8px 20px;background:#fff;border-bottom:3px solid #111111;font:700 14px/1.6 "Noto Sans JP",sans-serif;position:relative;z-index:50}
+.yg-head img{height:34px;display:block}.yg-head nav{display:flex;flex-wrap:wrap;gap:4px 18px}.yg-head a{color:#050505;text-decoration:none}.yg-head a:hover{color:#111111;text-decoration:underline}
+.yg-foot{padding:16px;text-align:center;background:#050505;color:#fff;font:12px/1.8 "Noto Sans JP",sans-serif}.yg-foot a{color:#fff;margin:0 8px}
+body.yg-light{margin:0;display:block;background:#fff!important;color:#050505;font-family:"Noto Sans JP",sans-serif}
 .yg-light .main{margin:0 auto!important;padding:24px 16px!important;width:auto!important;max-width:1100px;min-height:70vh}
-.yg-light .game-shell{box-shadow:none;border:1px solid #c8e8e8;border-top:3px solid #28a6a5;border-radius:4px;background:#fff}
+.yg-light .game-shell{box-shadow:none;border:1px solid #eeeeee;border-top:3px solid #111111;border-radius:4px;background:#fff}
 .yg-light .game-embed,.yg-light .game-embed>div{background-image:none}
 body.yg-app .yg-head{padding:4px 14px;font-size:12px}body.yg-app .yg-head img{height:24px}
 /* 全画面型は操作部を隠さないよう、右下の小さなメニューにする */
-body.yg-float .yg-head{position:fixed;right:8px;bottom:8px;padding:4px 10px;border:1px solid #28a6a5;border-radius:6px;gap:10px;font-size:11px;opacity:.9}
+body.yg-float .yg-head{position:fixed;right:8px;bottom:8px;padding:4px 10px;border:1px solid #111111;border-radius:6px;gap:10px;font-size:11px;opacity:.9}
 body.yg-float .yg-head img{height:18px}body.yg-float .yg-head a:not([href$="index.html"]):not([href$="mypage.html"]):not([href$="downloads.html"]){display:none}

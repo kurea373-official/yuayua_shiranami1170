@@ -15,25 +15,25 @@
 :root{
 
     /* Sky */
-    --sky:#90d1d1;
-    --sky-light:#e5f4f4;
-    --sky-dark:#28a6a5;
+    --sky:#bebebe;
+    --sky-light:#f7f7f7;
+    --sky-dark:#111111;
 
     /* River */
-    --river:#28a6a5;
-    --river-light:#92d2d1;
+    --river:#111111;
+    --river-light:#bfbfbf;
 
     /* Forest */
-    --forest:#28a6a5;
-    --forest-light:#28a6a5;
+    --forest:#111111;
+    --forest-light:#111111;
 
     /* Wood */
-    --wood:#28a6a5;
-    --wood-dark:#082627;
+    --wood:#111111;
+    --wood-dark:#050505;
 
     /* Rail */
-    --rail:#082627;
-    --rail-light:#28a6a5;
+    --rail:#050505;
+    --rail-light:#111111;
 
     /* Base */
     --bg:#f9fcfd;
@@ -41,10 +41,10 @@
 
     --card:rgba(255,255,255,.82);
 
-    --text:#082627;
-    --text-light:#28a6a5;
+    --text:#050505;
+    --text-light:#111111;
 
-    --border:rgba(40,166,165,.12);
+    --border:rgba(17,17,17,.12);
 
     --shadow:
     0 15px 35px rgba(0,0,0,.10);
@@ -81,7 +81,7 @@ background:
 
 linear-gradient(
 180deg,
-#e0f2f2 0%,
+#f5f5f5 0%,
 #f9fcfd 18%,
 #ffffff 42%,
 #f9fcfd 100%);
@@ -149,7 +149,7 @@ background:
 linear-gradient(
 180deg,
 transparent,
-rgba(40,166,165,.08)),
+rgba(17,17,17,.08)),
 
 url("images/mountain.svg");
 
@@ -197,9 +197,9 @@ background:
 
 linear-gradient(
 90deg,
-rgba(8,38,39,.92),
-rgba(40,166,165,.92),
-rgba(40,166,165,.92));
+rgba(5,5,5,.92),
+rgba(17,17,17,.92),
+rgba(17,17,17,.92));
 
 box-shadow:
 
@@ -225,12 +225,12 @@ repeating-linear-gradient(
 
 90deg,
 
-#082627 0 22px,
-#082627 22px 26px,
+#050505 0 22px,
+#050505 22px 26px,
 
-#28a6a5 26px 42px,
+#111111 26px 42px,
 
-#082627 42px 46px
+#050505 42px 46px
 
 );
 
@@ -282,7 +282,7 @@ font-size:13px;
 
 margin-top:6px;
 
-color:#e5f4f4;
+color:#f7f7f7;
 
 letter-spacing:.08em;
 
@@ -422,7 +422,7 @@ font-weight:700;
 
 margin-bottom:30px;
 
-color:#082627;
+color:#050505;
 
 letter-spacing:.05em;
 
@@ -461,7 +461,7 @@ background:
 
 linear-gradient(
 90deg,
-rgba(40,166,165,.6),
+rgba(17,17,17,.6),
 transparent);
 
 }
@@ -491,7 +491,7 @@ font-weight:700;
 
 margin-bottom:30px;
 
-color:#c7e8e8;
+color:#eeeeee;
 
 letter-spacing:.05em;
 
@@ -519,8 +519,8 @@ background:
 
 linear-gradient(
 135deg,
-#28a6a5,
-#28a6a5);
+#111111,
+#111111);
 
 color:white;
 
@@ -528,7 +528,7 @@ border:none;
 
 box-shadow:
 
-0 20px 40px rgba(40,166,165,.22);
+0 20px 40px rgba(17,17,17,.22);
 
 }
 
@@ -568,7 +568,7 @@ padding:18px 0;
 
 border-bottom:
 
-1px dashed rgba(40,166,165,.15);
+1px dashed rgba(17,17,17,.15);
 
 transition:.25s;
 
@@ -590,7 +590,7 @@ color:var(--forest);
 
 .profile-value{
 
-color:#082627;
+color:#050505;
 
 text-align:right;
 
@@ -641,7 +641,7 @@ padding:24px;
 
 border:
 
-1px solid rgba(40,166,165,.15);
+1px solid rgba(17,17,17,.15);
 
 box-shadow:
 
@@ -703,7 +703,7 @@ font-size:18px;
 
 font-weight:700;
 
-color:#082627;
+color:#050505;
 
 transition:.3s;
 
@@ -719,13 +719,13 @@ content:"🚉 ";
 
 content:"　›";
 
-color:#28a6a5;
+color:#111111;
 
 }
 
 .station-link:hover{
 
-color:#28a6a5;
+color:#111111;
 
 }
 
@@ -759,12 +759,12 @@ background:
 
 linear-gradient(
 135deg,
-#28a6a5,
-#28a6a5);
+#111111,
+#111111);
 
 box-shadow:
 
-0 6px 15px rgba(40,166,165,.35);
+0 6px 15px rgba(17,17,17,.35);
 
 }
 
@@ -799,7 +799,7 @@ transition:.3s;
 
 box-shadow:
 
-0 12px 25px rgba(40,166,165,.22);
+0 12px 25px rgba(17,17,17,.22);
 
 }
 
@@ -813,8 +813,8 @@ background:
 
 linear-gradient(
 135deg,
-#28a6a5,
-#28a6a5);
+#111111,
+#111111);
 
 }
 
@@ -830,7 +830,7 @@ transition:.3s;
 
 a:hover{
 
-color:#28a6a5;
+color:#111111;
 
 }
 /* ==========================================================
@@ -1149,7 +1149,7 @@ width:10px;
 
 ::-webkit-scrollbar-track{
 
-background:#e5f4f4;
+background:#f7f7f7;
 
 }
 
@@ -1193,7 +1193,7 @@ var(--forest)
 
 ::selection{
 
-background:#93d2d2;
+background:#bfbfbf;
 
 color:#fff;
 
@@ -1218,9 +1218,9 @@ background:
 
 linear-gradient(
 180deg,
-#28a6a5 0%,
-#082627 45%,
-#082627 100%);
+#111111 0%,
+#050505 45%,
+#050505 100%);
 
 color:#fff;
 
@@ -1250,13 +1250,13 @@ repeating-linear-gradient(
 
 90deg,
 
-#28a6a5 0 20px,
+#111111 0 20px,
 
-#28a6a5 20px 24px,
+#111111 20px 24px,
 
-#28a6a5 24px 42px,
+#111111 24px 42px,
 
-#28a6a5 42px 46px
+#111111 42px 46px
 
 );
 
@@ -1360,7 +1360,7 @@ footer p:last-child{
 
 font-size:13px;
 
-color:#d2ecec;
+color:#f1f1f1;
 
 letter-spacing:.08em;
 
@@ -1442,7 +1442,7 @@ opacity:1;
 
 border-color:
 
-rgba(40,166,165,.35);
+rgba(17,17,17,.35);
 
 }
 
@@ -1450,7 +1450,7 @@ section:hover{
 
 border-color:
 
-rgba(40,166,165,.22);
+rgba(17,17,17,.22);
 
 }
 
@@ -1659,7 +1659,7 @@ text-align:center;
 
     box-shadow:
 
-    0 8px 18px rgba(40,166,165,.3);
+    0 8px 18px rgba(17,17,17,.3);
 
 }
 
@@ -1861,9 +1861,9 @@ text-align:center;
 
     border:
 
-    8px solid #b1dfde;
+    8px solid #d1d1d1;
 
-    background:#d7efee;
+    background:#f3f3f3;
 
     padding:8px;
 
@@ -1904,7 +1904,7 @@ text-align:center;
 
     border:
 
-    1px solid rgba(40,166,165,.15);
+    1px solid rgba(17,17,17,.15);
 
 
     box-shadow:
@@ -1969,7 +1969,7 @@ text-align:center;
 
     overflow:hidden;
 
-    background:#bbe3e3;
+    background:#d7d7d7;
 
     margin:35px 0;
 
